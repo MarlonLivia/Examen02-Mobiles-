@@ -1,6 +1,6 @@
 # 🏥 Evaluación 2 – Hospital Salud
 
-**Autor:** Fernando Mas
+**Autor:** JhonBoza
 
 Aplicación desarrollada con **Spring Boot** para la gestión integral de pacientes, médicos, habitaciones y usuarios dentro de un entorno hospitalario.
 
@@ -55,7 +55,7 @@ Su diseño modular permite una fácil extensión y mantenimiento del código.
 
 ## 👨‍💻 Autor
 
-**Fernando Mas**  
+**JhonBoza**  
 Estudiante de Software 4to Ciclo 2025-2.  
 Proyecto académico – *Evaluación 2: Hospital Salud.*
 

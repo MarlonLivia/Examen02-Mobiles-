@@ -1,84 +1,290 @@
-.usuario-form {
-    background-color: #fdfdfd;
-    padding: 25px;
-    border-radius: 10px;
-    max-width: 600px;
-    margin: 40px auto;
-    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
-    animation: aparecer 0.4s ease;
+/* ===== FORMULARIO CREAR USUARIO PROFESIONAL ===== */
+.crear-usuario-container {
+    background: var(--white);
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+    animation: slideUp 0.6s ease-out;
+    max-width: 800px;
+    margin: 0 auto;
 }
 
-/* === Título === */
-.usuario-form h2 {
-    color: #2a9df4;
-    margin-bottom: 20px;
-    text-align: center;
+.crear-usuario-header {
+    background: var(--secondary-color);
+    color: white;
+    padding: 1.5rem 2rem;
+    margin: 0;
+    font-size: 1.5rem;
     font-weight: 600;
-    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: var(--border-radius-lg) var(--border-radius-lg) 0 0;
 }
 
-/* === Grupos de campos === */
+.btn-volver {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: var(--border-radius);
+    transition: var(--transition);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.btn-volver:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.5);
+    color: white;
+    text-decoration: none;
+}
+
+/* Sin icono en el header */
+
+.crear-usuario-content {
+    padding: 2rem;
+}
+
+/* ===== FORMULARIO ===== */
 .form-group {
-    margin-bottom: 15px;
-    display: flex;
-    flex-direction: column;
+    margin-bottom: 1.5rem;
 }
 
 .form-group label {
-    font-weight: 500;
-    margin-bottom: 5px;
-    color: #333;
-    font-size: 14px;
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    font-size: 0.9rem;
 }
 
 .form-group input,
-.form-group select {
-    padding: 8px 10px;
-    border: 1px solid #ccc;
-    border-radius: 6px;
-    font-size: 14px;
-    transition: border-color 0.3s, box-shadow 0.3s;
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--gray-300);
+    border-radius: var(--border-radius);
+    font-size: 0.9rem;
+    transition: var(--transition);
+    background: var(--white);
+    color: var(--text-dark);
 }
 
 .form-group input:focus,
-.form-group select:focus {
+.form-group select:focus,
+.form-group textarea:focus {
     outline: none;
-    border-color: #2a9df4;
-    box-shadow: 0 0 5px rgba(42, 157, 244, 0.5);
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 3px rgba(3, 105, 161, 0.1);
 }
 
-/* === Botón principal === */
-.btn-crear {
-    display: block;
-    width: 100%;
-    padding: 10px;
-    background-color: #2a9df4;
+.form-group input:invalid {
+    border-color: var(--danger-color);
+}
+
+.form-group input:valid {
+    border-color: var(--success-color);
+}
+
+/* ===== GRID DE CAMPOS ===== */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.form-grid.full {
+    grid-template-columns: 1fr;
+}
+
+/* ===== BOTONES DEL FORMULARIO ===== */
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--gray-200);
+}
+
+.btn-submit {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    background: var(--secondary-color);
     color: white;
-    border: none;
-    border-radius: 6px;
-    font-size: 16px;
-    font-weight: 500;
+    border: 1px solid var(--secondary-color);
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    font-size: 0.9rem;
     cursor: pointer;
-    transition: background-color 0.3s, transform 0.2s ease;
+    transition: var(--transition);
+    text-decoration: none;
+    box-shadow: var(--shadow);
 }
 
-.btn-crear:hover {
-    background-color: #1d7ac6;
-    transform: scale(1.02);
+.btn-submit:hover {
+    background: #075985;
+    border-color: #075985;
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-hover);
 }
 
-.btn-crear:active {
-    background-color: #16639d;
+/* Sin icono en botón submit */
+
+.btn-cancel {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    background: var(--gray-100);
+    color: var(--text-dark);
+    border: 1px solid var(--gray-300);
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: var(--transition);
+    text-decoration: none;
+    box-shadow: var(--shadow);
 }
 
-/* === Animación sutil === */
-@keyframes aparecer {
+.btn-cancel:hover {
+    background: var(--gray-200);
+    border-color: var(--gray-400);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-hover);
+}
+
+/* Sin icono en botón cancel */
+
+/* ===== VALIDACIÓN ===== */
+.error-message {
+    color: var(--danger-color);
+    font-size: 0.8rem;
+    margin-top: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+/* Sin icono en mensaje de error */
+
+.success-message {
+    color: var(--success-color);
+    font-size: 0.8rem;
+    margin-top: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+/* Sin icono en mensaje de éxito */
+
+/* ===== CAMPOS REQUERIDOS ===== */
+.required::after {
+    content: ' *';
+    color: var(--danger-color);
+    font-weight: bold;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    .crear-usuario-content {
+        padding: 1rem;
+    }
+    
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .form-actions {
+        flex-direction: column;
+    }
+    
+    .btn-submit,
+    .btn-cancel {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .crear-usuario-container {
+        margin: 0 1rem;
+    }
+    
+    .crear-usuario-header {
+        padding: 1rem;
+        font-size: 1.25rem;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        padding: 0.625rem 0.875rem;
+        font-size: 0.85rem;
+    }
+}
+
+/* ===== ANIMACIONES ===== */
+@keyframes slideUp {
     from {
         opacity: 0;
-        transform: translateY(10px);
+        transform: translateY(30px);
     }
     to {
         opacity: 1;
         transform: translateY(0);
     }
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+.form-group input:invalid {
+    animation: shake 0.3s ease-in-out;
+}
+
+/* ===== ESTADOS DE CARGA ===== */
+.btn-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.btn-submit:disabled:hover {
+    transform: none;
+    box-shadow: var(--shadow);
+}
+
+.loading {
+    position: relative;
+    color: transparent;
+}
+
+.loading::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 16px;
+    height: 16px;
+    margin: -8px 0 0 -8px;
+    border: 2px solid transparent;
+    border-top: 2px solid currentColor;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
 }

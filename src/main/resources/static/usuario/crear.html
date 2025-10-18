@@ -1,30 +1,38 @@
+<link rel="stylesheet" href="/layout.css">
 <link rel="stylesheet" href="/usuario/crear.css">
-<div class="usuario-form">
-    <h2>Crear Usuario</h2>
-    <form id="form-crear-usuario">
+<div class="crear-usuario-container">
+    <div class="crear-usuario-header">
+        <a href="/usuarios" class="btn-volver">Volver</a>
+        <span>Crear Usuario</span>
+    </div>
+    <div class="crear-usuario-content">
+        <form id="form-crear-usuario">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label class="required">Nombre</label>
+                    <input type="text" id="nombre" required>
+                </div>
 
-        <div class="form-group">
-            <label>Nombre</label>
-            <input type="text" id="nombre" required>
-        </div>
+                <div class="form-group">
+                    <label class="required">Password</label>
+                    <input type="password" id="colegiatura" required maxlength="8">
+                </div>
 
+                <div class="form-group">
+                    <label class="required">Rol</label>
+                    <select id="rol" required>
+                        <option value="admin">Admin</option>
+                        <option value="medico">Medico</option>
+                        <option value="recepcionista">Recepcionista</option>
+                        <option value="enfermera">Enfermera</option>
+                    </select>
+                </div>
+            </div>
 
-        <div class="form-group">
-            <label>Password:</label>
-            <input type="text" id="colegiatura" required maxlength="8">
-        </div>
-
-
-        <div class="form-group">
-            <label>Rol:</label>
-            <select id="rol" required>
-                <option value="admin">Admin</option>
-                <option value="medico">Medico</option>
-                <option value="recepcionista">Recepcionista</option>
-                <option value="enfermera">Enfermera</option>
-            </select>
-        </div>
-
-        <button type="submit" class="btn-crear">Guardar</button>
-    </form>
+            <div class="form-actions">
+                <button type="submit" class="btn-submit">Guardar</button>
+                <a href="/usuarios" class="btn-cancel">Cancelar</a>
+            </div>
+        </form>
+    </div>
 </div>

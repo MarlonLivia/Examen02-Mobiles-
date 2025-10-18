@@ -1,62 +1,76 @@
+<link rel="stylesheet" href="/layout.css">
 <link rel="stylesheet" href="/paciente/crear-paciente.css">
 
-<div class="paciente-form">
-    <h2>Crear Paciente</h2>
-    <form id="form-crear-paciente">
+<div class="crear-paciente-container">
+    <div class="crear-paciente-header">
+        <a href="/pacientes" class="btn-volver">Volver</a>
+        <span>Crear Paciente</span>
+    </div>
+    <div class="crear-paciente-content">
+        <form id="form-crear-paciente">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label class="required">DNI</label>
+                    <input type="text" id="dni" required>
+                </div>
 
-        <div class="form-group">
-            <label>DNI</label>
-            <input type="text" id="dni" required>
+                <div class="form-group">
+                    <label class="required">Nombres</label>
+                    <input type="text" id="nombres" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="required">Apellidos</label>
+                    <input type="text" id="apellidos" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="required">Fecha de Nacimiento</label>
+                    <input type="date" id="fechaNacimiento" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="required">Sexo</label>
+                    <select id="sexo" required>
+                        <option value="M">Masculino</option>
+                        <option value="F">Femenino</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label class="required">Telefono</label>
+                    <input type="text" id="telefono" required maxlength="9">
+                </div>
+            </div>
+
+            <div class="form-grid full">
+                <div class="form-group">
+                    <label class="required">Direccion</label>
+                    <input type="text" id="direccion" required>
+                </div>
+            </div>
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label class="required">Correo</label>
+                    <input type="email" id="correo" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="required">Estado</label>
+                    <select id="estado" required>
+                        <option value="activo">Activo</option>
+                        <option value="inactivo">Inactivo</option>
+                    </select>
+                </div>
+            </div>
+
+        <div class="form-actions">
+            <button type="submit" class="btn-submit">Guardar</button>
+            <a href="/pacientes" class="btn-cancel">Cancelar</a>
         </div>
-
-        <div class="form-group">
-            <label>Nombres:</label>
-            <input type="text" id="nombres" required>
-        </div>
-
-        <div class="form-group">
-            <label>Apellidos:</label>
-            <input type="text" id="apellidos" required>
-        </div>
-
-        <div class="form-group">
-            <label>Fecha de Nacimiento:</label>
-            <input type="date" id="fechaNacimiento" required>
-        </div>
-
-        <div class="form-group">
-            <label>Sexo:</label>
-            <select id="sexo" required>
-                <option value="M">Masculino</option>
-                <option value="F">Femenino</option>
-            </select>
-        </div>
-
-        <div class="form-group">
-            <label>Direccion:</label>
-            <input type="text" id="direccion" required>
-        </div>
-
-        <div class="form-group">
-            <label>Telefono:</label>
-            <input type="text" id="telefono" required maxlength="9">
-        </div>
-
-        <div class="form-group">
-            <label>Correo:</label>
-            <input type="email" id="correo" required>
-        </div>
-
-        <div class="form-group">
-            <label>Estado:</label>
-            <select id="estado" required>
-                <option value="activo">Activo</option>
-                <option value="inactivo">Inactivo</option>
-            </select>
-        </div>
-
-        <button type="submit" class="btn-crear">Guardar</button>
-    </form>
+        </form>
+    </div>
 </div>
 
 <script src="/paciente/crear.js"></script>
