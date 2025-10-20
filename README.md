@@ -1,6 +1,6 @@
 # 🏥 Evaluación 2 – Hospital Salud
 
-**Autor:** JhonBoza
+**Autor:** Marlon Livia
 
 Aplicación desarrollada con **Spring Boot** para la gestión integral de pacientes, médicos, habitaciones y usuarios dentro de un entorno hospitalario.
 
@@ -55,7 +55,7 @@ Su diseño modular permite una fácil extensión y mantenimiento del código.
 
 ## 👨‍💻 Autor
 
-**JhonBoza**  
+**Marlon Livia**  
 Estudiante de Software 4to Ciclo 2025-2.  
 Proyecto académico – *Evaluación 2: Hospital Salud.*
 

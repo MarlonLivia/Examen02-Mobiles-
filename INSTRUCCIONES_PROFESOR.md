@@ -1,6 +1,6 @@
 # HOSPITAL APP - INSTRUCCIONES
 
-**Estudiante**: JhonBoza  
+**Estudiante**: Marlon Livia  
 **Proyecto**: Evaluación 2 - Hospital Salud
 
 ## PASOS PARA EJECUTAR:

@@ -1,7 +1,7 @@
 -- =====================================================
 -- SCRIPT DE CONFIGURACIÓN MYSQL PARA HOSPITAL APP
 -- =====================================================
--- Desarrollado por: JhonBoza
+-- Desarrollado por: Marlon Livia
 -- Proyecto: Evaluación 2 - Hospital Salud
 -- =====================================================
 
